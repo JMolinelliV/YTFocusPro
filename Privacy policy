@@ -1,0 +1,48 @@
+# Privacy Policy for YouTube Focus Pro
+
+Last updated: 2026-02-21
+
+YouTube Focus Pro is a browser extension designed to help you stay focused on YouTube by replacing the home feed with a minimalist focus screen and hiding distracting elements such as Shorts and certain side panels.
+
+## Data Collection
+
+We do **not** collect, store, or transmit any personal data.
+
+Specifically:
+
+- We do not collect your name, email address, or any contact information.
+- We do not collect your browsing history.
+- We do not track which videos you watch.
+- We do not use analytics, tracking pixels, or third‑party advertising scripts.
+
+All logic runs locally in your browser.
+
+## Permissions
+
+The extension requests access only to:
+
+- `https://www.youtube.com/*`
+
+This permission is required solely so the extension can:
+
+- Inject its content script and styles on YouTube pages.
+- Replace the YouTube homepage with a focus screen.
+- Hide certain distracting elements (e.g., Shorts, some side panels).
+
+The extension does **not** access any other sites.
+
+## Storage
+
+The extension does **not** use browser storage to save user data or settings. No configuration, history, or identifiers are stored by the extension.
+
+## Third‑Party Services
+
+The extension does not communicate with any external servers or third‑party APIs. Fonts and images used by the extension are either bundled inside the extension or loaded from standard font CDNs (e.g., Google Fonts) purely for visual appearance, not for tracking.
+
+## Changes to This Policy
+
+If this privacy policy changes in the future, we will update this page and the “Last updated” date above.
+
+## Contact
+
+If you have any questions about this privacy policy, please contact the developer via the Chrome Web Store listing page.
